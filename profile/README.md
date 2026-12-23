@@ -2,7 +2,9 @@
 
 Hi, I'm Derek. I build things, break things, and get curious about too many of them.
 
-Jack of All Bits is where I keep the things I make or am into. I call each one a bit, big or small, finished or not. Here are a few:
+Jack of All Bits is where I keep the things I make or am into. I call each one a bit, big or small, finished or not.
+
+Here are a few:
 
 - **[WICK](https://jackofallbits.com/bits/wick/)** - a browser game where light is your territory, your walls, your money AND your life bar
 - **[Homelab](https://jackofallbits.com/bits/homelab/)** - four machines at home running as one Proxmox cluster
